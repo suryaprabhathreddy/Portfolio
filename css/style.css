@@ -267,6 +267,12 @@ main{overflow:hidden;isolation:isolate}
 #lcnums button strong{font:700 clamp(1.55rem,2vw,2rem) var(--display);display:block;color:var(--fg)}
 #lcnums button:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dot);box-shadow:0 0 12px var(--dot);margin-right:.6em;vertical-align:middle}
 #lcnums button:hover,#lcnums button[aria-pressed=true]{color:var(--dot)}
+#lcLanguages:not([hidden]){
+ display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1.1rem;
+ color:#a6b5cc;font:400 clamp(.8rem,1vw,.92rem)/1.4 DM,sans-serif;
+}
+#lcLanguages span{white-space:nowrap}
+#lcLanguages b{margin-left:.38em;color:#c8d3e6;font-variant-numeric:tabular-nums}
 #ghstats{display:flex;gap:clamp(1.5rem,3vw,3.5rem);margin:clamp(1.1rem,3.7dvh,3rem) 0}
 #ghstats:empty{display:none}
 #ghstats div{color:var(--dim);font-size:.96rem}

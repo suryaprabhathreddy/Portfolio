@@ -167,7 +167,44 @@
     } finally { ghBusy=false;$('#ghRefresh').disabled=false;reviewProjects(ghSnapshot); }
   }
 
+  const languageKey = 'surya-lc-languages:' + LC.user;
+  const savedLanguages = read(languageKey);
+  let languageBusy = false, languageNext = 0;
+  function showLanguages(counts, fetchedAt){
+    if(!counts || typeof counts !== 'object' || Array.isArray(counts))return false;
+    const rows=Object.entries(counts);
+    if(!rows.length || !rows.every(([name,n])=>name.trim() && integer(n) && n>0))return false;
+    const group=$('#lcLanguages');
+    group.replaceChildren(...rows.sort((a,b)=>b[1]-a[1]).map(([name,n])=>{
+      const item=document.createElement('span'), count=document.createElement('b');
+      count.textContent=n;
+      item.append(name+' ',count);
+      return item;
+    }));
+    group.title=fetchedAt?'Language counts as of '+stamp(fetchedAt):'Saved language counts';
+    group.hidden=false;
+    return true;
+  }
+  if(integer(savedLanguages?.fetchedAt) && showLanguages(savedLanguages.counts,savedLanguages.fetchedAt)){
+    languageNext=Math.min(Date.now()+PERIOD,savedLanguages.fetchedAt+PERIOD);
+  }else showLanguages(LC.languages);
+
+  async function fetchLanguages(){
+    if(languageBusy || Date.now()<languageNext || LC.endpoint || LC.provider!=='public')return;
+    languageBusy=true;
+    languageNext=Date.now()+PERIOD;
+    try{
+      const data=await get('https://alfa-leetcode-api.onrender.com/'+encodeURIComponent(LC.user)+'/language');
+      const rows=data?.languageProblemCount;
+      if(!Array.isArray(rows) || !rows.every(r=>typeof r?.languageName==='string'))return;
+      const counts=Object.fromEntries(rows.map(r=>[r.languageName,r.problemsSolved]));
+      const fetchedAt=Date.now();
+      if(showLanguages(counts,fetchedAt))save(languageKey,{counts,fetchedAt});
+    }catch{ /* Keep the last language counts if this feed is unavailable. */ }
+    finally{languageBusy=false;}
+  }
   async function fetchLeetCode(){
+    fetchLanguages();
     if(lcBusy || Date.now()<lcNext || (!LC.endpoint && LC.provider!=='public'))return;
     lcBusy=true;lcNext=Date.now()+PERIOD;
     $('#lcRefresh').disabled=true;
@@ -215,7 +252,7 @@
   };
   $('#lcRefresh').onclick=()=>{
     if(Date.now()-lastLC<15000){showToast('Wait a few seconds before refreshing again.');return}
-    lastLC=Date.now();lcNext=0;fetchLeetCode();
+    lastLC=Date.now();lcNext=languageNext=0;fetchLeetCode();
   };
   function tick(){
     if(document.hidden)return;
@@ -224,5 +261,5 @@
   }
   tick();setInterval(tick,60000);window.addEventListener('pagechange',tick);
   document.addEventListener('visibilitychange',tick);
-  window.addEventListener('online',()=>{ghNext=0;lcNext=0;tick()});
+  window.addEventListener('online',()=>{ghNext=lcNext=languageNext=0;tick()});
 })();

@@ -1,6 +1,7 @@
 /* Public handles and offline fallback. For a custom feed see README.md. */
 const LC = {
   user:'surya__777', easy:146, medium:172, hard:27,
+  languages:{'C++':352, JavaScript:15, Java:4},
   source:'manual', provider:'public', endpoint:''
 };
 LC.total=LC.easy+LC.medium+LC.hard;
