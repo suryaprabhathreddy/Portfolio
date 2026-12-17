@@ -1,0 +1,424 @@
+/* The home composition keeps the luminous surface clear of the wordmark. */
+:root{--timing:cubic-bezier(.22,.74,.23,1)}
+#passage{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+#nav{gap:clamp(1rem,2.02vw,2.8rem)}
+#nav a{font-size:clamp(.94rem,1.1vw,1.16rem)}
+.intro .surname{letter-spacing:.363em;color:#dceafe}
+.intro h1{width:fit-content}
+.wordmark{overflow:visible}
+.intro h1:after{content:'';position:absolute;inset:0;pointer-events:none}
+/* Keep the sky beneath the globe and the type, even during a cut. */
+#hero:before{background:none}
+#dust{opacity:.65;transition:opacity .8s}
+body:has(#hero:not([hidden])) #backdrop{
+  background:radial-gradient(ellipse 44% 63% at 73% 49%,#0d3781a6 0%,#081f4ca8 32%,transparent 82%),
+    radial-gradient(ellipse 78% 33% at 75% 8%,#0c2c6352,transparent 88%),
+    radial-gradient(ellipse 63% 54% at 13% 76%,#081d463f,transparent 83%),
+    linear-gradient(127deg,#030a18,#020613 51%,#030e27)
+}
+body:has(#hero:not([hidden])) #dust{opacity:.98}
+#hero{isolation:isolate}
+#hero .orbital{position:absolute;display:grid;place-items:center;left:73%;top:49%;translate:-50% -50%;width:min(46.7vw,93dvh,1270px);aspect-ratio:1;animation:reform 1.5s var(--timing) both}
+#globe{position:absolute;display:block;width:112%;height:100%;left:-6%;top:0;touch-action:none;cursor:grab;outline-offset:-3vw}
+#globe:active{cursor:grabbing}
+#globe:focus-visible{outline:1px solid #81ceff9e;outline-offset:1px;border-radius:12px}
+.drag-hint{position:absolute;top:89%;color:#abc8e5;font:400 .84rem DM,sans-serif;display:flex;align-items:center;gap:.6em;pointer-events:none;opacity:.83;transition:opacity .5s}
+.drag-hint .icon{height:1.45em;width:1.45em;stroke-width:1.3}
+.touched .drag-hint{opacity:0}
+@keyframes reform{0%{scale:.67;opacity:0;filter:blur(13px)}45%{opacity:1}100%{scale:1;opacity:1;filter:none}}
+.recruiter .orbital{display:none!important}
+#preview-beam{transform-origin:300px 300px;filter:drop-shadow(0 0 6px #9cf);stroke-width:3px;opacity:0;transition:opacity .18s,transform .43s var(--timing);animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+#skillButtons button:focus-visible .icon{box-shadow:0 0 27px #86cfff}
+#skillButtons button{outline-offset:8px}
+#skillButtons button:focus-visible{border-radius:50%}
+#contact:before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 50% 75% at 80% 53%,#12388d55,transparent 90%)}
+#contact:after{content:'';position:absolute;width:75vw;height:75vw;z-index:-1;left:54vw;top:50%;translate:0 -50%;border-radius:50%;background:radial-gradient(circle at center,transparent 58%,#438bda22 65%,#60c6ff99 69%,#dcffff 70%,#3169b5a0 70.35%,transparent 71%);mask-image:linear-gradient(transparent 0%,#000 48%,transparent 100%);filter:drop-shadow(0 0 29px #63aaff);opacity:.55;animation:pulse-halo 7s ease-in-out infinite alternate;pointer-events:none}
+@keyframes pulse-halo{to{scale:.95;opacity:.92}}
+.mail a{position:relative;transition:color .3s,text-shadow .3s}
+.mail a:hover{text-shadow:0 0 28px #8cf9}
+#copy{transition:transform .35s,translate .2s}
+#copy:active{transform:rotate(-9deg) scale(.9)}
+/* Strong, reversible blue fills and a specular edge that follows the pointer. */
+:is(.btn,.round,#next,#menuButton,.socials a,.under,#sound,#nav a,.project-tabs button,#nexus a,#seal,.medal,.handle){
+  translate:var(--dx,0) var(--dy,0);transition:translate .28s var(--timing),transform .38s var(--timing),border-color .36s,box-shadow .4s,background-color .36s,color .3s,letter-spacing .38s
+}
+:is(.btn,#next,.round,.socials a){position:relative;isolation:isolate;overflow:hidden}
+:is(.btn,#next,.round,.socials a):before,:is(.btn,#next,.round):after{
+  content:'';position:absolute;inset:-1px;z-index:-1;pointer-events:none;
+  transform:translateX(-106%);transition:transform .46s cubic-bezier(.67,.02,.16,1);
+  background:linear-gradient(105deg,#0538e4 3%,#007cff 63%,#3cc8ff);
+}
+:is(.btn,#next,.round):after{transform:translateX(-135%);background:linear-gradient(112deg,transparent 30%,#edfbff70 52%,transparent 65%);transition:.56s .02s;mix-blend-mode:screen}
+.socials a{border-radius:50%}
+.socials a:before{background:radial-gradient(circle at center,#124fa6,#0d347766)}
+:is(.btn,#next,.round,.socials a):is(:hover,:focus-visible):not(:disabled):before{transform:none}
+:is(.btn,#next,.round):is(:hover,:focus-visible):not(:disabled):after{transform:translateX(132%)}
+:is(.btn,#next,.round,.socials a):is(:hover,:focus-visible):not(:disabled){border-color:#a3eeff!important;color:#fff;box-shadow:0 0 0 4px #0070ff16,0 8px 30px #0066ff66,0 0 18px #3baaff33;transform:translateY(-2px)}
+.btn.primary:is(:hover,:focus-visible){background:#0b61bd;color:white}
+.btn:hover{letter-spacing:.018em}
+#nav a:hover{color:#bceaff;text-shadow:0 0 18px #49b5ff}
+#nav a:hover:after{transform:translateX(-50%) scaleX(1.7)}
+#menuButton:hover i:first-child{transform:translateX(3px)}
+#menuButton:hover i:last-child{transform:translateX(-3px)}
+#menuButton i{transition:transform .32s}
+.under{position:relative}
+.under:after{content:'';position:absolute;height:2px;bottom:-1px;left:0;width:100%;background:var(--ice);box-shadow:0 0 14px #318fff;scale:0 1;transform-origin:left;transition:scale .34s}
+.under:hover:after,.under:focus-visible:after{scale:1}
+#steps button:hover:before{height:4px}
+.project-tabs button:hover{color:#c1e6ff;text-shadow:0 0 20px #52baff}
+#extra{--light:#9df5ff}
+#extra #featureName{font-size:clamp(2.4rem,4.8vw,5.6rem);overflow-wrap:anywhere}
+#extra #featureName.long{font-size:clamp(1.65rem,3.1vw,3.4rem);line-height:1.1}
+#featureGraphic{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:spin7 55s linear infinite;filter:drop-shadow(0 0 14px #29f5ff5c)}
+#extra .copy p{overflow-wrap:anywhere}
+@keyframes spin7{to{transform:rotate(360deg)}}
+.repo-top{margin-bottom:1.2rem}
+#repoPage{font:400 .86rem Mono,monospace;color:#b7cae0;margin-right:.45rem}
+#github .repos{min-width:0}
+#repoBack:disabled,#repoNext:disabled{opacity:.35}
+/* Certificate showcase */
+.trophy{display:grid;justify-items:center;perspective:1100px}
+#seal{width:min(26vw,37dvh,415px);aspect-ratio:1;padding:0;display:block;position:relative;border-radius:50%;background:radial-gradient(closest-side,#23589977,#08122422);transform:rotateX(var(--ax,0deg)) rotateY(var(--ay,0deg));filter:drop-shadow(0 0 28px #3f8fff40)}
+#seal svg{display:block;width:100%;filter:drop-shadow(0 7px 1px #1a3a69)}
+#seal:is(:hover,:focus-visible){filter:drop-shadow(0 0 29px #53a9ff88)}
+.engraving{transform-origin:0 0;animation:spin7 50s linear infinite}
+#certificates h2{font-size:clamp(3rem,min(5.6vw,10dvh),6.9rem)}
+#certificates .copy h2+p{font-size:clamp(1.1rem,1.65vw,1.62rem);color:#e6f4ff}
+.cert-meta{margin-top:.3rem;font-size:1.04rem}
+.trophy h3{font:400 .94rem DM,sans-serif;color:#c5d7f7;letter-spacing:.015em;margin:clamp(1.6rem,4.3dvh,3.8rem) 0 1.4rem}
+.shelf{width:min(100%,36vw,58dvh);display:flex;justify-content:space-evenly;gap:.5rem;perspective:650px;position:relative}
+.shelf:after{content:'';position:absolute;bottom:-.7rem;left:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,#568fff,#b2ecff,#568fff,transparent);filter:drop-shadow(0 4px 6px #358aff)}
+.medal{position:relative;display:grid;place-items:center;color:var(--tone);width:min(8.35vw,12.3dvh,8.8rem);transform:rotateX(var(--ax,0deg)) rotateY(var(--ay,0deg))}
+.medal svg{width:100%;display:block;filter:drop-shadow(0 0 13px color-mix(in srgb,var(--tone),transparent 75%))}
+.medal strong{text-align:center;font:700 clamp(1.23rem,min(2.1vw,3.6dvh),2.68rem)/1.04 var(--display);position:absolute;top:38%;letter-spacing:-.05em;color:#effaff}
+.medal small{margin-top:.26em;color:var(--tone);font:.45em var(--mono);display:block;text-transform:uppercase;letter-spacing:.12em}
+.medal:hover{scale:1.11}
+#proof{width:min(95vw,1040px)}
+#proof img{width:100%;height:auto;display:block}
+#proof .btn{min-height:40px;font-size:.95rem;padding:.5em 1.2em}
+@media(min-width:981px) and (max-width:1220px){
+  #nav{gap:1.18rem}#nav a{font-size:.9rem}
+  #header{grid-template-columns:.48fr auto 1fr}
+  .utilities{gap:1rem}
+  #sound{font-size:.88rem;gap:.5rem}
+}
+@media(max-width:1110px){
+  #hero .orbital{left:73%;width:min(46.6vw,88dvh)}
+  .intro .wordmark{width:min(39vw,73dvh)}
+  .intro .surname{font-size:2.17vw}
+  .vault .copy .btn{padding-inline:1rem}
+  .vault .actions{gap:.68rem}
+  #certificates h2{font-size:5.7vw}
+}
+@media(min-width:761px) and (max-width:980px){
+  #hero .roles{font-size:1.6vw}
+  #hero .intro .btn{font-size:.9rem;padding-inline:1rem}
+  #hero .intro .actions{gap:.64rem}
+  .project-tabs:has(#extraTab:not([hidden])){gap:1rem}
+  #skillList.dense{font-size:.88rem}
+}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  #hero .orbital{left:50%;top:66%;width:min(95vw,50dvh,680px)}
+  .intro .wordmark{width:min(79vw,47dvh,480px)}
+  .intro .surname{font-size:min(4.6vw,2.85dvh,1.75rem);letter-spacing:.315em}
+  .drag-hint{font-size:.79rem;top:92.5%}
+  .intro .actions{gap:.65rem}
+  .project-tabs:has(#extraTab:not([hidden])) button{font-size:clamp(.76rem,3.5vw,.99rem)}
+  #extra #featureName{font-size:2.1rem}
+  #extra #featureName.long{font-size:1.5rem}
+  #extra .project-visual{height:28dvh}
+  #github .layout{gap:2.6dvh}
+  #github .repos{width:100%;max-width:100%}
+  .repo-top{margin-bottom:.72rem}
+  #pages .round{width:34px;height:34px}
+  #repoPage{font-size:.82rem;margin-right:.16rem}
+  #certificates .layout{gap:3dvh;align-items:center}
+  #certificates .eyebrow{margin-bottom:.68rem}
+  #certificates h2{font-size:min(9vw,6.4dvh);max-width:100%}
+  #certificates h2 br{display:none}
+  #certificates .copy h2+p{font-size:1.07rem;margin-top:.75rem}
+  .cert-meta{font-size:.96rem}
+  #certificates .actions{margin-top:1.1rem}
+  #seal{width:min(61vw,28dvh)}
+  .trophy h3{margin:2dvh 0 1.2dvh;font-size:.9rem}
+  .shelf{width:min(84vw,45dvh)}
+  .medal{width:min(21vw,10.7dvh)}
+  .medal strong{font-size:min(5.8vw,3dvh)}
+  #contact:after{width:145vw;height:145vw;left:68vw;opacity:.26}
+  #proof .dialogbar h2{font-size:1.13rem}
+  .recruiter .hero{align-items:center}
+}
+@media(max-width:760px) and (max-height:765px){
+  #github .layout{gap:1rem}
+  #github .eyebrow{display:none}
+  #hero .orbital{width:min(94vw,49dvh);top:66%}
+  #certificates .copy .actions{margin-top:.9rem}
+  #certificates .eyebrow{display:flex}
+}
+@media(max-width:370px){
+  #certificates .copy .actions .btn{padding-inline:.75rem!important}
+  #certificates .under{font-size:.84rem}
+  .drag-hint{top:95%}
+}
+@media(max-height:641px) and (orientation:portrait){
+  #certificates .layout{gap:1rem}
+  #certificates .eyebrow{margin-bottom:.54rem}
+  #seal{width:25dvh}
+  .drag-hint{display:none}
+  #hero .orbital{top:67%;width:min(93vw,48dvh)}
+}
+@media(max-height:540px) and (orientation:landscape){
+  #hero .orbital{left:74%;top:49%;width:min(44vw,80dvh)}
+  .drag-hint{display:none}
+  .intro .wordmark{width:min(39vw,65dvh)}
+  .intro .surname{font-size:2.02vw}
+  #github .layout,#certificates .layout{display:grid;gap:2%;align-items:center}
+  #seal{width:37dvh}
+  #certificates h2{font-size:min(4.55vw,10dvh)}
+  #certificates h2 br{display:block}
+  #certificates .copy h2+p{margin-top:.5rem}
+  #certificates .copy .actions{flex-wrap:wrap}
+  .trophy h3{font-size:.82rem;margin:1rem 0 .5rem}
+  .medal{width:13dvh}
+  .medal strong{font-size:3.8dvh}
+  .shelf{width:57dvh}
+  #extra .project-visual{height:100%}
+  .project-tabs:has(#extraTab:not([hidden])){gap:.75rem}
+  .project-tabs:has(#extraTab:not([hidden])) button{font-size:.81rem}
+}
+/* Hold the page controls still when the last result is a single repository. */
+#contact:after{display:none}
+#signature{position:absolute;left:74%;top:49%;translate:-50% -50%;width:min(45vw,75dvh);height:auto;aspect-ratio:1;pointer-events:none;filter:drop-shadow(0 0 15px #2c81ff88)}
+.contactCopy{position:relative}
+#contact .contactCopy h2+p{max-width:min(42vw,42ch)}
+#extra .copy :is(h2,p){overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical}
+#extra .copy h2{-webkit-line-clamp:2;line-clamp:2}
+#extra .copy h2+p{-webkit-line-clamp:4;line-clamp:4}
+#extra .copy .stack{-webkit-line-clamp:1;line-clamp:1}
+#extra #featureLink{flex:none}
+#extra .copy .eyebrow{display:flex}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+ #hero .roles{font-size:clamp(.81rem,3.49vw,1.1rem)}
+ #contact .contactCopy h2+p{max-width:42ch}
+ #signature{width:min(64vw,36dvh);top:28%;left:50%}
+ #contact .contactCopy{margin:auto 0;translate:0 13dvh}
+ #extra .project-visual{height:26dvh}
+ #extra .copy h2+p{-webkit-line-clamp:3;line-clamp:3}
+}
+@media(max-width:760px) and (max-height:805px){
+ #github .eyebrow{display:none}
+}
+@media(max-width:370px) and (orientation:portrait),(max-height:650px) and (orientation:portrait){
+ #signature{width:min(58vw,32dvh);top:24%}
+ #extra .project-visual{height:19dvh}
+}
+@media(max-height:605px) and (orientation:portrait){
+ #seal{width:22dvh}
+ .trophy h3{margin-top:.77rem}
+ #github .layout{gap:.66rem}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #signature{top:50%;left:79%;width:36vw}
+ #contact .contactCopy{translate:none}
+ #contact .contactCopy h2+p{max-width:52vw}
+ #extra .project-visual{height:100%}
+ #extra .copy .eyebrow{display:none}
+ #extra .copy h2+p{-webkit-line-clamp:3;line-clamp:3}
+}
+@media(max-width:355px){
+ .intro .actions .btn{min-height:41px}
+ #hero .roles{font-size:.775rem}
+ #extra #featureNext{font-size:.81rem}
+}
+
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  body:has(#hero:not([hidden])) #backdrop{background:radial-gradient(ellipse 78% 40% at 50% 66%,#0c3277aa,transparent 82%),linear-gradient(162deg,#040e22,#020611 41%,#04122b)}
+}
+@media(max-height:540px) and (orientation:landscape){
+  #hero .orbital{width:min(44vw,80dvh)}
+}
+/* Repositories. The hub and its links share one coordinate system. */
+#github .repos{
+  --node:clamp(48px,min(4.6vw,7.2dvh),74px);
+  --span:clamp(304px,min(45dvh,33vw),545px);
+  --label:clamp(.96rem,1.14vw,1.28rem);
+  --rise:9px;min-width:0;margin:0;
+}
+#github .repo-top{margin:0;gap:10px}
+.repo-tools,#repo-mode,#repo-mode button{display:flex;align-items:center;justify-content:center}
+.repo-tools{gap:.94rem}
+#repo-mode{padding:3px;gap:1px;border-radius:24px;border:1px solid #afceff40;background:#07132b80}
+#repo-mode button{width:42px;height:34px;border-radius:24px;color:#9db2d3}
+#repo-mode button[aria-pressed=true]{background:#174283;border:1px solid #5686c28c;box-shadow:inset 0 0 12px #66bdff28;color:#eafaff}
+#repo-mode button:hover{color:white;background-color:#2855a0}
+#repo-mode button .icon{width:19px;height:19px}
+#nexus{position:relative;width:100%;height:var(--span);margin:clamp(8px,1.6dvh,20px) auto;isolation:isolate}
+#nexus.map-view{max-width:calc(var(--span)*1.7)}
+.repo-orbits,.repo-lines{position:absolute;pointer-events:none;z-index:-1}
+.repo-orbits{height:94%;aspect-ratio:1;left:50%;top:48%;translate:-50% -50%;
+  background:radial-gradient(closest-side,#277aff50,#13368b30 46%,transparent 100%)}
+.repo-orbits i{position:absolute;border:1px solid #8dcbff26;border-radius:100%;inset:3% -26%;transform:rotate(-12deg)}
+.repo-orbits i:nth-child(2){inset:11% -13%;transform:rotate(14deg);border-style:dashed;border-color:#649fff44}
+.repo-orbits i:nth-child(3){inset:12%;transform:none;border-color:#579dff35}
+.repo-orbits i:nth-child(3):after{position:absolute;content:'';inset:5%;border-radius:100%;background:repeating-conic-gradient(#78baff7a 0 .5deg,transparent .5deg 4deg);mask:radial-gradient(closest-side,transparent 96%,#000 96%);animation:spin7 130s linear infinite}
+.repo-lines{width:100%;height:100%;inset:0;overflow:visible}
+.link-line{fill:none;stroke:var(--repo);opacity:.76;transition:opacity .32s}
+.link-line path{vector-effect:non-scaling-stroke;stroke-width:1.1px}
+.link-line path:first-child{opacity:.28}
+.link-line path:nth-child(2){stroke-dasharray:1 3;opacity:.63}
+.link-line path:last-child{stroke-dasharray:1.7 98.3;stroke-linecap:round;stroke-width:2.7px;filter:drop-shadow(0 0 .8px #50bbff);animation:relay 5.2s linear infinite}
+.link-line.lit{opacity:1}
+.link-line.lit path:nth-child(2){stroke-dasharray:none;stroke-width:1.6px}
+.link-line.lit path:last-child{stroke:#ffffff;stroke-width:3.5px;animation-duration:2.9s}
+@keyframes relay{to{stroke-dashoffset:-100}}
+#nexus .github-hub,#nexus .satellite i{
+  width:var(--node);height:var(--node);display:grid;place-items:center;position:relative;border-radius:50%;
+  color:var(--repo);border:1px solid color-mix(in srgb,var(--repo) 66%,#142c60);
+  background:radial-gradient(ellipse at 28% 10%,#4369998a,transparent 60%),linear-gradient(155deg,#0f2350,#020922 78%);
+  box-shadow:0 0 0 4px #449aff10,0 0 32px #1961eb45,inset 0 0 12px #68b4ff40;
+  transition:scale .38s var(--timing),box-shadow .38s,border-color .38s
+}
+#nexus .github-hub{
+  --repo:#8ad9ff;width:calc(var(--node)*1.48);height:calc(var(--node)*1.48);
+  position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);color:white;
+  background:radial-gradient(ellipse at 31% 0%,#2879bf,#103c98 30%,#061635 76%);
+  box-shadow:inset 0 0 16px #6ecfff7a,0 0 0 5px #235cff21,0 0 43px #0972ff9c;
+}
+.github-hub:before,.github-hub:after{content:'';position:absolute;inset:-12%;border-radius:100%;pointer-events:none}
+.github-hub:before{border:1px solid #7fceff78;animation:pulseHub 4.7s ease-out infinite}
+.github-hub:after{
+  background:conic-gradient(from 6deg,transparent 9%,#4e8cff 27%,#dbf9ff 33%,transparent 33.4%,transparent 56%,#559ff3 73%,#d1fcff 83%,transparent 83.4%);
+  mask:radial-gradient(closest-side,transparent 95%,black 96%);animation:spin7 19s linear infinite
+}
+@keyframes pulseHub{0%{scale:.96;opacity:0}20%{opacity:.87}100%{scale:1.46;opacity:0}}
+#nexus .github-hub .icon{width:59%;height:59%}
+#nexus .github-hub:is(:hover,:focus-visible){box-shadow:0 0 45px #269bffaf,inset 0 0 26px #54c4ff}
+#nexus.map-view .satellite{
+  position:absolute;width:32%;height:var(--node);display:grid;justify-items:center;place-content:center;
+  transform:translate(-50%,-50%);outline-offset:5px;
+}
+#nexus .satellite .icon{width:48%;height:48%;stroke-width:1.75}
+#nexus .satellite:is(:hover,:focus-visible) i,
+#nexus .satellite.lit i{
+  color:#fff;border-color:#cfedff;
+  box-shadow:0 0 0 5px #439bff1c,0 0 32px #288bffc9,inset 0 0 23px #398dffd4;
+  scale:1.08
+}
+#nexus .satellite strong{
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:-.015em;
+  font:700 var(--label)/1.24 DM,sans-serif;color:#dcecff;
+}
+#nexus.map-view .satellite strong{
+  position:absolute;top:calc(100% + var(--rise));text-align:center;width:max-content;max-width:100%;
+  text-shadow:0 0 6px #050d23,0 1px 4px #01040d;
+}
+#nexus.map-view .north strong{top:auto;bottom:calc(100% + var(--rise))}
+#nexus.map-view .satellite.lit strong{color:var(--repo)}
+#nexus.map-view small{display:none}
+#repo-details{padding-top:clamp(12px,1.7dvh,21px);border-top:1px solid #bae4ff3d;position:relative}
+#repo-details:before{content:'';position:absolute;width:13%;height:1px;left:0;top:-1px;background:var(--repo);box-shadow:0 0 11px var(--repo)}
+#repo-details>div{display:flex;align-items:baseline;justify-content:space-between;gap:.7em}
+#repo-details strong{font:700 clamp(1.14rem,1.4vw,1.65rem)/1.28 var(--display);letter-spacing:-.022em}
+#repo-details b{font:400 .92rem var(--mono);color:var(--repo)}
+#repo-details strong,#repo-details p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#repo-details p{margin-top:.36rem;font-size:.92rem;line-height:1.45;min-height:1.45em}
+#repo-details p.repo-desc{font-size:1rem;color:#d1daec}
+#nexus.list-view{display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:3px}
+#nexus.list-view .satellite{display:flex;gap:.92rem;align-items:center;min-width:0;border-bottom:1px solid #b6deff26}
+#nexus.list-view .satellite i{flex:none;width:min(40px,calc(var(--span)*.139));height:min(40px,calc(var(--span)*.139))}
+#nexus.list-view .satellite small{font-size:.94rem;color:var(--repo);margin-left:auto}
+#nexus.list-view .satellite.lit{background:linear-gradient(90deg,transparent,#215dba2a,transparent)}
+#repo-details:empty{display:none}
+@media(max-width:1160px),(max-height:785px){
+  #repo-details .repo-desc{display:none}
+  #github .repos{--rise:6px;--node:clamp(43px,min(5vw,7dvh),58px);--label:.94rem}
+  #nexus.map-view .satellite{width:35%}
+  #repo-details p,#repo-details b{font-size:.875rem}
+}
+@media(min-width:761px) and (aspect-ratio > 1/1) and (max-width:980px){
+  #github .layout{grid-template-columns:42% 55%;gap:3%}
+  #github .repos{--span:clamp(251px,33vw,325px);--node:4.9vw;--label:.89rem}
+  #github .repo-top h3{font-size:1.3rem}
+  #github #ghstats{justify-content:space-between;gap:.36rem}
+  #github #ghstats div{font-size:.81rem}
+  #github .copy .actions{gap:.64rem}
+  #github .copy .btn{font-size:.91rem;padding-inline:.95rem}
+}
+@media(max-width:980px),(max-height:720px){
+  #nexus{margin:6px auto}
+  #github #repo-mode button,#pages .round{width:34px;height:30px}
+  #repo-mode{padding:2px}
+  #repo-mode button .icon{width:17px;height:17px}
+  #pages{gap:4px}
+  .repo-tools{gap:.52rem}
+  #repoPage{font-size:.78rem;margin-right:0}
+  #repo-details{padding-top:.62rem}
+  #repo-details strong{font-size:1rem}
+  #repo-details p{margin-top:.3rem}
+}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  #github .layout{gap:clamp(.76rem,2.2dvh,1.6rem);max-width:560px}
+  #github .repos{
+    --span:clamp(210px,min(30dvh,67vw),330px);
+    --node:clamp(33px,min(10vw,4.7dvh),49px);--rise:5px;--label:clamp(.81rem,3.47vw,1rem);
+  }
+  #github .eyebrow{display:none}
+  #github .copy .actions{margin-top:1rem}
+  #github #ghstats{margin:.78rem 0}
+  #github .repo-top h3{font-size:1.29rem}
+  #nexus.map-view .satellite{width:35%}
+  #nexus.list-view .satellite{gap:.66rem}
+  #nexus.list-view .satellite small{font-size:.82rem}
+  #repo-details .repo-desc{display:none}
+  #repo-details p,#repo-details b{font-size:.825rem}
+  #repo-details p{margin-top:.22rem}
+  #repo-details strong{font-size:.99rem}
+  #repo-details{padding-top:.54rem}
+  .repo-orbits{max-width:67%;height:auto;width:var(--span)}
+}
+@media(max-width:760px) and (max-height:808px){
+  #github .repos{--span:clamp(180px,28.5dvh,225px);--node:clamp(31px,4.6dvh,38px);--rise:4px}
+  #github .layout{gap:.85rem}
+  #github #ghstats{margin:.55rem 0}
+  #github .copy .actions{margin-top:.75rem}
+  #repo-details .repo-desc{display:none}
+  #github .status{font-size:.8rem;margin-top:.5rem}
+}
+@media(max-width:760px) and (max-height:709px){
+  #repo-details{display:none}
+  #github .repos{--label:.8rem}
+  #github .layout{gap:.56rem}
+  #github .repo-top h3{font-size:1.12rem}
+  #nexus{margin:3px auto}
+}
+@media(max-width:760px) and (max-height:624px){
+  #github .repos{--span:min(31dvh,180px);--node:30px;--rise:3px}
+  #github .copy .actions{margin-top:.64rem}
+  #github .handle{margin-top:.16rem}
+  #github .copy .btn{min-height:39px}
+  #github .status{margin-top:.36rem}
+}
+@media(max-width:380px){
+  #github .repo-top:has(#pages:not([hidden])) h3{font-size:1rem}
+  .repo-tools{gap:5px}
+  #github #repo-mode button,#pages .round{width:30px;height:28px}
+  #repoPage{font-size:.75rem;white-space:nowrap;letter-spacing:-.03em}
+}
+@media(max-height:615px) and (orientation:landscape){
+  #github .repos{--node:min(8.6dvh,42px);--rise:4px;--span:min(51dvh,288px);--label:.84rem}
+  #repo-details{display:none}
+  #github .repo-top h3{font-size:1.16rem}
+  #github .repo-top{gap:5px}
+  #nexus{margin:4px auto 0}
+  #github .repos{margin:0}
+  #github .repo-top:has(#pages:not([hidden])) h3{font-size:1rem}
+  #nexus.list-view .satellite small{font-size:.8rem}
+}
+
+/* Keep the persistent focus ring for keyboard navigation only. */
+#globe:focus:not(:focus-visible){outline:none}
+@media(min-width:761px) and (min-aspect-ratio:3/2){
+  #hero .drag-hint{top:88.5%;font-size:.84rem}
+}
+@media(max-width:760px) and (max-height:745px){#hero .drag-hint{display:none}}

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090a">
+  <meta name="description" content="Surya Prabhath Reddy C, a computer science student at SRM University. Explore CodeQuest, Fit-Verse 3D, competitive programming and my skills and education.">
+  <meta property="og:title" content="Surya Prabhath Reddy C — Beyond the Code">
+  <meta property="og:type" content="website">
+  <title>Surya Prabhath Reddy C — Beyond the Code</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm.woff" as="font" type="font/woff" crossorigin>
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/v7.css" rel="stylesheet">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/sound.js"></script>
+  <script defer src="js/cuts.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/motion.js"></script>
+  <script defer src="js/profiles.js"></script>
+  <script defer src="js/showcase.js"></script>
+  <script defer src="js/interactions.js"></script>
+  <script defer src="js/globe.js"></script>
+  <script defer src="js/sync.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="github-icon" viewBox="0 0 24 24">
+    <path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.637 22.41c.575.105.785-.25.785-.554 0-.272-.01-1.18-.016-2.14-3.2.695-3.875-1.357-3.875-1.357-.523-1.33-1.277-1.684-1.277-1.684-1.044-.714.079-.7.079-.7 1.155.082 1.763 1.186 1.763 1.186 1.025 1.757 2.689 1.25 3.343.956.103-.743.4-1.25.73-1.538-2.55-.29-5.23-1.275-5.23-5.681 0-1.255.449-2.28 1.183-3.085-.12-.29-.513-1.46.112-3.043 0 0 .963-.308 3.162 1.179a11 11 0 0 1 5.758 0c2.2-1.487 3.16-1.18 3.16-1.18.627 1.584.233 2.755.114 3.044.735.805 1.183 1.83 1.183 3.085 0 4.416-2.685 5.387-5.242 5.67.412.356.78 1.056.78 2.13 0 1.54-.015 2.782-.015 3.158 0 .307.205.665.79.552A11.5 11.5 0 0 0 12 .8Z"/>
+  </symbol>
+  <symbol id="in-icon" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3.5 1.7h17A1.8 1.8 0 0 1 22.3 3.5v17a1.8 1.8 0 0 1-1.8 1.8h-17a1.8 1.8 0 0 1-1.8-1.8v-17a1.8 1.8 0 0 1 1.8-1.8ZM5 9.4v10h3.1v-10Zm1.55-5.1a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6Zm3.65 5.1v10h3.1v-5c0-1.38.3-2.57 1.92-2.57 1.56 0 1.65 1.48 1.65 2.67v4.9H20v-5.53c0-2.65-.58-4.76-3.72-4.76-1.5 0-2.53.82-2.96 1.61h-.05V9.4Z"/></symbol>
+  <symbol id="lc-icon" viewBox="0 0 24 24"><g stroke-width="2.7"><path d="m14.9 2.1-10 10a4 4 0 0 0 .1 5.8l3.2 3a4.05 4.05 0 0 0 5.6-.1l2.8-2.7M7.9 9.1c2.6-2.6 5.1-3 7.55-.65l2.35 2.25M11.4 14.5h9"/></g></symbol>
+  <symbol id="document-icon" viewBox="0 0 24 24"><path d="M6 2.8h8.4L19.5 8v12.2a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.8a1 1 0 0 1 1-1Zm8 0V8h5.5M9 12h6m-6 4h5"/></symbol>
+  <symbol id="grid-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+  <symbol id="prev-icon" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+  <symbol id="next-icon" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M4 15.5a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h9.5a1 1 0 0 1 1 1"/></symbol>
+  <symbol id="close-icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="refresh-icon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M4.1 8a9 9 0 0 1 15-2l2 4M3 14l2 4a9 9 0 0 0 15-2"/></symbol>
+  <symbol id="play-icon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4a1.2 1.2 0 0 1 1.8-1l13 8a1.1 1.1 0 0 1 0 2l-13 8A1.2 1.2 0 0 1 6 20Z"/></symbol>
+</svg>
+<a class="skip" href="#projects">Skip to projects</a>
+<header id="header">
+  <a class="brand" href="#hero" aria-label="Surya home"><img src="assets/mark.svg" width="52" height="45" alt=""></a>
+  <nav id="nav" aria-label="Main"><a href="#hero">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#leetcode">LeetCode</a>
+    <a href="#github">GitHub</a>
+    <a href="#education">Journey</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a></nav>
+  <div class="utilities">
+    <button id="sound" aria-pressed="false" title="Toggle music and sound effects (M)" aria-label="Sound">
+      <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span id="soundLabel">Sound off</span>
+    </button>
+    <button id="menuButton" aria-label="Open menu" title="Menu" aria-haspopup="dialog" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div id="backdrop" aria-hidden="true"><canvas id="dust"></canvas></div>
+<main>
+  <section id="hero" class="page hero" aria-label="Home">
+    <div class="orbital">
+      <canvas id="globe" role="button" aria-label="Trefoil. Drag or use arrow keys to rotate. Press Enter to change shape." tabindex="0"></canvas>
+      <div class="drag-hint" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M10 3Q10 12 1 13Q10 13 10 22Q11 13 20 13Q11 12 10 3Z" fill="#a2dfff" stroke="none"/><path d="M18 2v6m-3-3h6"/></svg>Drag to rotate<span style="color:var(--ice)">·</span>Tap to reshape</div>
+    </div>
+    <div class="intro">
+      <p class="eyebrow">Beyond the code</p>
+      <h1><span class="sr-only">Surya </span>
+        <svg class="wordmark" viewBox="0 0 606 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="enamel" x2="0" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f7faff"/><stop offset="1" stop-color="#c4d9ee"/></linearGradient></defs>
+          <g fill="url(#enamel)" fill-rule="evenodd">
+            <path d="M101 0v18H34c-9 0-12 4-12 11 0 8 4 11 12 11h39c22 0 32 9 32 29 0 21-11 31-33 31H1V81h69c9 0 13-3 13-11 0-8-4-11-13-11H32C10 59 0 49 0 29S11 0 33 0Z"/>
+            <path d="M126 0h22v57c0 17 6 23 24 23h15c18 0 24-6 24-23V0h22v59c0 29-13 41-45 41h-17c-32 0-45-12-45-41Z"/>
+            <path d="M259 100V0h70c24 0 36 11 36 33 0 18-8 29-23 32l28 35h-28l-25-32h-36v32Zm22-81v31h46c11 0 16-5 16-16 0-10-5-15-16-15Z"/>
+            <path d="M374 0h27l34 43 34-43h27l-50 62v38h-22V62Z"/>
+            <path d="m481 100 54-100h17l54 100h-25l-38-74-38 74Z"/>
+          </g>
+        </svg>
+        <span class="surname">Prabhath Reddy C</span>
+      </h1>
+      <p class="roles"><span>Aspiring Full-Stack Developer</span><i></i><span>Problem Solver</span></p>
+      <div class="actions">
+        <a href="#projects" class="btn primary"><svg class="icon" aria-hidden="true"><use href="#grid-icon"/></svg>View projects</a>
+        <a href="#resume" class="btn"><svg class="icon" aria-hidden="true"><use href="#document-icon"/></svg>Résumé</a>
+      </div>
+    </div>
+    </section>
+  <section id="skills" class="page" aria-labelledby="skillsTitle" hidden>
+    <div class="layout">
+      <div class="copy">
+        <p class="eyebrow">About me</p>
+        <h2 id="skillsTitle">Skills &amp;<br> interests<span>.</span></h2>
+        <p class="bio">I’m Surya, a <span id="bioYear">third-year</span> Computer Science and Engineering student at SRM University. <span class="optionalBio">I enjoy solving algorithm problems and building interactive web apps.</span></p>
+        <div class="actions">
+          <button class="btn" data-dialog="bio">More about me</button>
+          <button class="under" data-dialog="skillOverview">All skills</button>
+        </div>
+      </div>
+      <div class="skill-orbit" role="group" aria-label="Select a skill category">
+        <svg id="constellation" viewBox="0 0 600 600" aria-hidden="true">
+         <defs>
+           <radialGradient id="glass"><stop offset="0" stop-color="#0a1839"/><stop offset=".8" stop-color="#071228"/><stop offset="1" stop-color="#134681"/></radialGradient>
+           <linearGradient id="halo"><stop stop-color="#ccf5ff"/><stop offset=".38" stop-color="#258dff"/><stop offset=".76" stop-color="#636ffc"/><stop offset="1" stop-color="#a2f9ff"/></linearGradient>
+         </defs>
+         <g fill="none" stroke="#73afff" stroke-opacity=".32">
+          <circle cx="300" cy="300" r="236"/><circle cx="300" cy="300" r="247" stroke-dasharray="1 8" stroke-width="3"/>
+          <circle cx="300" cy="300" r="176" stroke-dasharray="2 9"/><circle cx="300" cy="300" r="155" fill="url(#glass)" fill-opacity=".6"/>
+          <g class="ringspin"><circle cx="300" cy="300" r="165" stroke="url(#halo)" stroke-width="2.8" stroke-opacity="1" stroke-dasharray="152 450 76 359"/><circle cx="300" cy="64" r="4" fill="#b5f4ff"/></g>
+          <path id="edges"/><path id="beam" d="M300 136V64" stroke="#8ae7ff" stroke-opacity="1" stroke-width="2"/>
+         </g>
+        </svg>
+        <div id="skillList" aria-live="polite"></div><div id="skillButtons"></div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="page" aria-label="Projects" hidden>
+    <div class="project-stage">
+      <div class="project-tabs" role="tablist" aria-label="Projects">
+        <button role="tab" id="codeTab" aria-selected="true" aria-controls="codequest">CodeQuest</button>
+        <button role="tab" id="fitTab" aria-selected="false" aria-controls="fitverse" tabindex="-1">Fit-Verse 3D</button>
+        <button role="tab" id="siteTab" aria-selected="false" aria-controls="site" tabindex="-1">Portfolio</button>
+        <button role="tab" id="extraTab" aria-selected="false" aria-controls="extra" tabindex="-1" hidden>More work</button>
+      </div>
+      <article role="tabpanel" id="codequest" aria-labelledby="codeTab" class="project">
+        <div class="copy">
+          <p class="eyebrow">Interactive learning</p>
+          <h2>CodeQuest<span>.</span></h2>
+          <p>Step through an algorithm, watch the data change and test your understanding with a quiz. I built CodeQuest to make computer science easier to see.</p>
+          <p class="stack">React.js · JavaScript · HTML · CSS · Vite</p>
+          <div class="actions">
+            <button class="btn primary" data-dialog="sortDialog"><svg class="icon" aria-hidden="true"><use href="#play-icon"/></svg>Try the demo</button>
+            <a class="btn" href="https://github.com/suryaprabhathreddy/CODE-QUEST" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>Repository</a>
+          </div>
+        </div>
+        <div class="project-visual"><img src="assets/code.webp" alt="Exploded violet glass stack with a code symbol"></div>
+      </article>
+      <article role="tabpanel" id="fitverse" aria-labelledby="fitTab" class="project" hidden>
+        <div class="copy">
+          <p class="eyebrow">Virtual fitting room</p>
+          <h2>Fit-Verse 3D<span>.</span></h2>
+          <p>My prototype pairs a rotatable avatar with size charts read from images. Shoppers can save their measurements and compare sizes across brands.</p>
+          <p class="stack">Python · JavaScript · WebGL · SQLite</p>
+          <div class="actions">
+            <button class="btn primary" data-dialog="fitDialog">Try size matching</button>
+            <button class="under" data-dialog="fitDetails">Project details</button>
+          </div>
+        </div>
+        <div class="project-visual"><img src="assets/jacket.webp" alt="Concept render of a silver jacket transitioning into a blue wireframe"></div>
+      </article>
+      <article role="tabpanel" id="site" aria-labelledby="siteTab" class="project" hidden>
+        <div class="copy">
+          <p class="eyebrow">Creative development</p>
+          <h2>Beyond the Code<span>.</span></h2>
+          <p>For this portfolio I paired page transitions with sound and built an interactive 3D core. Drag the core or use its arrow keys to turn the geometry.</p>
+          <p class="stack">JavaScript · Canvas · SVG · Web Audio</p>
+          <div class="actions"><button class="btn primary" id="remix">Change geometry</button><button class="under" id="openSearch">Quick search</button></div>
+        </div>
+        <div class="project-visual"><canvas id="core" tabindex="0" aria-label="Interactive 3D core. Drag or use the arrow keys to rotate."></canvas></div>
+      </article>
+      <article role="tabpanel" id="extra" aria-labelledby="extraTab" class="project" hidden>
+        <div class="copy" aria-live="polite">
+          <p class="eyebrow">Selected from GitHub</p>
+          <h2 id="featureName"></h2>
+          <p id="featureDescription"></p><p id="featureStack" class="stack"></p>
+          <div class="actions"><a class="btn primary" id="featureLink" target="_blank" rel="noopener noreferrer">Repository</a><button class="btn" id="featureNext">Next project</button></div>
+        </div>
+        <div class="project-visual"><canvas id="featureGraphic" width="900" height="900" aria-hidden="true"></canvas></div>
+      </article>
+    </div>
+  </section>
+  <section id="leetcode" class="page profiles" aria-labelledby="leetTitle" hidden>
+    <div class="layout">
+      <div class="copy">
+        <p class="eyebrow">Problem solving</p>
+        <h2 id="leetTitle">LeetCode<span>.</span></h2>
+        <a class="handle" href="https://leetcode.com/u/surya__777/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#lc-icon"/></svg>@surya__777</a>
+        <div class="badges"><span>2026 badges</span><div>50 <small>days</small></div><div>100 <small>days</small></div><div>200 <small>days</small></div></div>
+        <div class="actions">
+          <a class="btn primary" href="https://leetcode.com/u/surya__777/" target="_blank" rel="noopener noreferrer">View profile</a>
+          <button id="lcRefresh" class="btn"><svg class="icon" aria-hidden="true"><use href="#refresh-icon"/></svg>Refresh</button>
+        </div>
+        <p class="status" id="lcstatus" role="status">Saved counts</p>
+      </div>
+      <div class="lc-visual">
+        <div id="reactor" class="reactor" role="group" aria-label="Problems solved by difficulty">
+          <svg viewBox="0 0 400 400" aria-hidden="true">
+            <circle cx="200" cy="200" r="184" fill="none" stroke="#6bbfff" stroke-dasharray="1.3 8.34" stroke-width="8" opacity=".52"/>
+            <circle cx="200" cy="200" r="167" fill="none" stroke="#679eff40"/>
+            <circle cx="200" cy="200" r="149" fill="none" stroke="#ffffff0d" stroke-width="15"/>
+            <g id="segments" transform="rotate(-90 200 200)"></g>
+            <circle cx="200" cy="200" r="126" fill="none" stroke="#80d9ff44" stroke-dasharray="2 7"/>
+          </svg>
+          <div><strong id="total"></strong><span id="totalTitle">Solved</span></div>
+        </div>
+        <div id="lcnums"></div>
+      </div>
+    </div>
+  </section>
+  <section id="github" class="page profiles" aria-labelledby="ghTitle" hidden>
+    <div class="layout">
+      <div class="copy">
+        <p class="eyebrow">Public activity</p><h2 id="ghTitle">GitHub<span>.</span></h2>
+        <a class="handle" href="https://github.com/suryaprabhathreddy" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>@suryaprabhathreddy</a>
+        <div id="ghstats"></div>
+        <div id="activity" hidden><div id="cells"></div><p id="ghgridlabel"></p></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/suryaprabhathreddy" target="_blank" rel="noopener noreferrer">View profile</a>
+          <button id="ghRefresh" class="btn"><svg class="icon" aria-hidden="true"><use href="#refresh-icon"/></svg>Refresh</button>
+        </div>
+        <p class="status" id="ghstatus" role="status">Checking GitHub…</p>
+      </div>
+      <div class="repos">
+        <div class="repo-top"><h3>Repositories</h3>
+          <div class="repo-tools">
+          <div id="pages" hidden><span id="repoPage" aria-live="polite"></span><button class="round" id="repoBack" aria-label="Previous repositories"><svg class="icon" aria-hidden="true"><use href="#prev-icon"/></svg></button><button class="round" id="repoNext" aria-label="Next repositories"><svg class="icon" aria-hidden="true"><use href="#next-icon"/></svg></button></div>
+        <div id="repo-mode" role="group" aria-label="Repository layout">
+          <button id="repoMap" title="Repository map" aria-label="Repository map" aria-pressed="true"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="5" r="2.8"/><circle cx="5" cy="18" r="2.8"/><circle cx="19" cy="18" r="2.8"/><path d="M10.6 7.3 6.4 15.5m7-8.2 4.2 8.2m-10 2.5h8.8"/></svg></button>
+          <button id="repoList" title="Repository list" aria-label="Repository list" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M8.5 5.5h12m-12 6.5h12m-12 6.5h12M3 5.5h.8M3 12h.8M3 18.5h.8" stroke-width="2"/></svg></button>
+        </div></div></div>
+        <div id="nexus" role="group" aria-label="Public repositories"></div>
+        <div id="repo-details"></div>
+      </div>
+    </div>
+  </section>
+  <section id="education" class="page" aria-labelledby="journeyTitle" hidden>
+    <div class="journey-body"><p class="eyebrow">Journey</p><h2 id="journeyTitle">Education<span>.</span></h2>
+      <div class="studies">
+      <article><span class="meta">Expected 2028</span><div><h3>B.Tech in Computer Science and Engineering</h3><p>SRM University · <span id="journeyYear">Third year</span></p></div><div><strong>8.56</strong><p>Current CGPA / 10</p></div></article>
+      <article><span class="meta">2024</span><div><h3>Class XII · Intermediate</h3><p>Sri Chaitanya Junior College · Andhra Pradesh Board</p></div><div><strong>95.7%</strong><p>957 / 1,000</p></div></article>
+      <article><span class="meta">2022</span><div><h3>Class X · SSC</h3><p>Sri Chaitanya EM High School · Andhra Pradesh Board</p></div><div><strong>88.83%</strong><p>533 / 600</p></div></article>
+    </div>
+
+      <a class="btn" href="#certificates">View certificates</a>
+    </div>
+  </section>
+  <section id="certificates" class="page" aria-labelledby="certTitle" hidden>
+    <div class="layout vault">
+      <div class="copy">
+        <p class="eyebrow">Certificates</p>
+        <h2 id="certTitle">Programming<br> in Java<span>.</span></h2>
+        <p>NPTEL · IIT Kharagpur</p>
+        <p class="cert-meta">Elite certification · October 2025</p>
+        <div class="actions"><button class="btn primary" data-dialog="proof">Preview certificate</button>
+          <a class="under" href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs110/Course/NPTEL25CS110S37520201510916236.pdf" target="_blank" rel="noopener noreferrer">Verify at NPTEL</a></div>
+      </div>
+      <div class="trophy">
+        <button id="seal" data-dialog="proof" aria-label="Open Java certificate">
+          <svg viewBox="-162 -162 324 324" aria-hidden="true">
+            <defs>
+              <linearGradient id="medalMetal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#a4ecff"/><stop offset=".13" stop-color="#365da0"/><stop offset=".36" stop-color="#102248"/><stop offset=".64" stop-color="#071229"/><stop offset=".85" stop-color="#243b68"/><stop offset="1" stop-color="#87d0ff"/></linearGradient>
+              <linearGradient id="platinum" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#438ccd"/><stop offset=".18" stop-color="#faffff"/><stop offset=".3" stop-color="#729ad9"/><stop offset=".5" stop-color="#fff"/><stop offset=".75" stop-color="#5c85c7"/><stop offset="1" stop-color="#dcf7ff"/></linearGradient>
+              <path id="engrave" d="M0,-114a114,114 0 1 1 0,228a114,114 0 1 1 0,-228"/>
+            </defs>
+            <circle r="150" fill="#08172e" stroke="url(#platinum)" stroke-width="4"/>
+            <circle r="142" fill="none" stroke="url(#platinum)" stroke-width="6" stroke-dasharray="1 4"/>
+            <g class="engraving"><text textLength="710" fill="#cbe8ff" font-family="Mono,monospace" font-size="16"><textPath href="#engrave" textLength="712"> N P T E L  ✦  I I T   K H A R A G P U R  ✦  J A V A  ✦  2 0 2 5  ✦ </textPath></text></g>
+            <circle r="98" fill="url(#medalMetal)" stroke="url(#platinum)" stroke-width="3"/>
+            <circle r="91" fill="none" stroke="#98d8ff" stroke-width=".7"/>
+            <g fill="url(#platinum)" text-anchor="middle"><text y="5" font-family="Space, sans-serif" font-weight="700" font-size="51" letter-spacing="-2">Elite</text><text y="41" font-family="Mono,monospace" font-size="14" letter-spacing="4">NPTEL</text></g>
+            <path d="M0-69 3-56 15-53 3-50 0-38-3-50-15-53-3-56Z" fill="#e3fcff"/>
+          </svg>
+        </button>
+        <h3>LeetCode badges · 2026</h3>
+        <div class="shelf"><div class="medal" style="--tone:#75e6f7"><svg viewBox="0 0 112 118" aria-hidden="true"><path d="M56 3 106 30V87L56 115 6 87V30Z" fill="url(#medalMetal)" stroke="currentColor" stroke-width="1.5"/>
+<path d="M56 10 100 34V83L56 108 12 83V34Z" fill="none" stroke="currentColor" opacity=".75"/>
+<path d="m18 38 38-21 38 21M19 80l37 21 37-21" fill="none" stroke="currentColor" stroke-dasharray="2 3"/>
+<path d="M56 20l2.8 6.8L66 29l-7.2 2.4L56 38l-2.8-6.6L46 29l7.2-2.2Z" fill="currentColor"/>
+</svg><strong>50<small>days</small></strong></div><div class="medal" style="--tone:#82a9ff"><svg viewBox="0 0 112 118" aria-hidden="true"><path d="M56 3 106 30V87L56 115 6 87V30Z" fill="url(#medalMetal)" stroke="currentColor" stroke-width="1.5"/>
+<path d="M56 10 100 34V83L56 108 12 83V34Z" fill="none" stroke="currentColor" opacity=".75"/>
+<path d="m18 38 38-21 38 21M19 80l37 21 37-21" fill="none" stroke="currentColor" stroke-dasharray="2 3"/>
+<path d="M56 20l2.8 6.8L66 29l-7.2 2.4L56 38l-2.8-6.6L46 29l7.2-2.2Z" fill="currentColor"/>
+</svg><strong>100<small>days</small></strong></div><div class="medal" style="--tone:#d9adff"><svg viewBox="0 0 112 118" aria-hidden="true"><path d="M56 3 106 30V87L56 115 6 87V30Z" fill="url(#medalMetal)" stroke="currentColor" stroke-width="1.5"/>
+<path d="M56 10 100 34V83L56 108 12 83V34Z" fill="none" stroke="currentColor" opacity=".75"/>
+<path d="m18 38 38-21 38 21M19 80l37 21 37-21" fill="none" stroke="currentColor" stroke-dasharray="2 3"/>
+<path d="M56 20l2.8 6.8L66 29l-7.2 2.4L56 38l-2.8-6.6L46 29l7.2-2.2Z" fill="currentColor"/>
+</svg><strong>200<small>days</small></strong></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="page" aria-labelledby="contactTitle" hidden>
+    <canvas id="signature" aria-hidden="true"></canvas>
+    <div class="contactCopy">
+      <p class="eyebrow">Contact</p><h2 id="contactTitle">Let’s talk<span>.</span></h2>
+      <p>Have a project in mind or an internship opportunity? I’d love to hear from you.</p>
+      <div class="mail"><a href="mailto:suryaprabhathreddy2007@gmail.com" id="email">suryaprabhathreddy2007@gmail.com</a>
+        <button class="round" id="copy" aria-label="Copy email address" title="Copy email"><svg class="icon"><use href="#copy-icon"/></svg></button></div>
+    <div class="actions"><a class="under" href="https://www.linkedin.com/in/surya-c-6764213a3" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="under" href="https://github.com/suryaprabhathreddy" target="_blank" rel="noopener noreferrer">GitHub</a><a class="under" href="https://leetcode.com/u/surya__777/" target="_blank" rel="noopener noreferrer">LeetCode</a><a class="under" href="#resume">Résumé</a></div>
+
+    </div>
+  </section>
+</main>
+<canvas id="passage" aria-hidden="true"></canvas>
+<footer class="floor">
+  <div class="socials">
+        <a href="https://github.com/suryaprabhathreddy" aria-label="GitHub profile" title="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg></a>
+        <a href="https://www.linkedin.com/in/surya-c-6764213a3" aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#in-icon"/></svg></a>
+        <a href="https://leetcode.com/u/surya__777/" aria-label="LeetCode profile" title="LeetCode" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#lc-icon"/></svg></a>
+      </div>
+
+  <div class="progress" aria-label="Page navigation"><span id="pageIndex">01</span><div id="steps"></div><span>08</span></div>
+  <div class="paging">
+    <button class="round" id="prev" aria-label="Previous page"><svg class="icon" aria-hidden="true"><use href="#prev-icon"/></svg></button>
+    <button id="next"><span>Skills &amp; interests</span><svg class="icon" aria-hidden="true"><use href="#next-icon"/></svg></button>
+  </div>
+</footer>
+<dialog id="menu" aria-labelledby="menuTitle">
+ <div class="dialogbar"><h2 id="menuTitle">Menu</h2><button class="round" data-close aria-label="Close menu"><svg class="icon"><use href="#close-icon"/></svg></button></div>
+ <nav class="all-links" aria-label="All sections"><a href="#hero">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#leetcode">LeetCode</a>
+    <a href="#github">GitHub</a>
+    <a href="#education">Journey</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+   <button data-dialog="bio">About me</button>
+   <a href="#resume">Résumé</a>
+ </nav>
+ <div class="settings">
+   <button id="mode" aria-pressed="false">Recruiter mode <span>Off</span></button>
+   <button id="motion" aria-pressed="true">Motion <span>On</span></button>
+   <button data-sound aria-pressed="false">Sound <span>Off</span></button>
+   <label for="music">Music <input type="range" min="0" max="100" value="48" id="music"></label>
+   <label for="fx">Effects <input type="range" min="0" max="100" value="65" id="fx"></label>
+   <button id="kb">Quick search <kbd>Ctrl K</kbd></button>
+ </div>
+</dialog>
+<dialog id="palette" aria-label="Quick search">
+ <div class="dialogbar"><input id="query" type="search" placeholder="Find a section or action" aria-label="Search the portfolio" autocomplete="off"><button class="round" aria-label="Close search" data-close><svg class="icon"><use href="#close-icon"/></svg></button></div>
+ <div id="commands"></div>
+</dialog>
+<dialog id="resume" aria-labelledby="resumeTitle">
+  <div class="dialogbar"><h2 id="resumeTitle">Résumé</h2>
+    <a class="btn primary" download href="assets/Surya-Prabhath-Reddy-C.pdf">Download PDF</a>
+    <button class="round" data-close aria-label="Close résumé"><svg class="icon"><use href="#close-icon"/></svg></button>
+  </div>
+  <img alt="One-page résumé of Surya Prabhath Reddy C" src="assets/resume-page-1.jpg" width="1191" height="1684" loading="lazy">
+</dialog>
+<dialog id="bio" aria-labelledby="bioLabel"><div class="dialogbar"><h2 id="bioLabel">About me</h2><button class="round" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="dialogContent"><p>I’m Surya Prabhath Reddy C, based in Chennai. I’m working toward a career in full-stack development while studying computer science at SRM University.</p>
+<p>I enjoy competitive programming and projects that make abstract ideas easier to understand. With CodeQuest, I wanted people to see exactly when an algorithm compares and swaps two values.</p>
+<p>Outside programming, I edit videos in DaVinci Resolve. I’m also interested in learning 3D modelling, visual effects and motion graphics.</p>
+<div class="actions"><a href="#resume" class="btn primary">View résumé</a><a href="#contact" class="btn">Get in touch</a></div></div></dialog><dialog id="skillOverview" aria-labelledby="skillOverviewLabel"><div class="dialogbar"><h2 id="skillOverviewLabel">Skills &amp; interests</h2><button class="round" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="dialogContent"><dl id="allSkills"></dl></div></dialog>
+<dialog id="proof" aria-labelledby="proofLabel">
+<div class="dialogbar"><h2 id="proofLabel">Programming in Java</h2><a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs110/Course/NPTEL25CS110S37520201510916236.pdf" class="btn" target="_blank" rel="noopener noreferrer">Verify</a><button class="round" data-close aria-label="Close certificate"><svg class="icon"><use href="#close-icon"/></svg></button></div>
+<img src="assets/java.jpg" width="1600" height="1147" alt="Surya Prabhath Reddy C, Programming in Java, Elite, IIT Kharagpur, July to October 2025" loading="lazy">
+</dialog>
+<dialog id="sortDialog" aria-labelledby="sortDialogLabel"><div class="dialogbar"><h2 id="sortDialogLabel">CodeQuest</h2><button class="round" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="dialogContent"><div class="demo panel">
+        <div class="demobar"><strong>Bubble sort</strong><span class="meta">C++ demo</span></div>
+        <pre aria-label="Bubble sort in C plus plus"><code><span>for</span> (int i = 0; i &lt; n-1; i++)
+  <span>for</span> (int j = 0; j &lt; n-i-1; j++)
+    <span>if</span> (a[j] &gt; a[j+1])
+      swap(a[j], a[j+1]);</code></pre>
+        <div id="bars" aria-label="Array"></div>
+        <p id="stepText" role="status"></p>
+        <div class="demo-controls"><button class="btn primary" id="play">Play</button><button class="btn" id="step">Step</button><button class="under" id="reset">Reset</button></div>
+      </div>
+</div></dialog><dialog id="fitDetails" aria-labelledby="fitDetailsLabel"><div class="dialogbar"><h2 id="fitDetailsLabel">Fit-Verse 3D</h2><button class="round" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="dialogContent"><p class="eyebrow">In development</p><p>Different brands can use the same size label for different measurements. Fit-Verse compares a shopper’s measurements with the size chart for a specific item.</p>
+<p>The prototype includes a 360° avatar, editable body measurements, saved avatars and optical character recognition for size charts. Product links and photo-based avatar creation are planned.</p>
+<p>The jacket is concept artwork. The size demo uses an illustrative chart.</p>
+<div class="actions"><button class="btn primary" data-dialog="fitDialog">Try size matching</button></div></div></dialog><dialog id="fitDialog" aria-labelledby="fitDialogLabel"><div class="dialogbar"><h2 id="fitDialogLabel">Fit-Verse size demo</h2><button class="round" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="dialogContent"><p>Move the slider to match a chest measurement against a sample jacket chart.</p>
+<label class="measure" for="chest">Chest circumference <output id="cm">96 cm</output></label>
+<input type="range" id="chest" min="76" max="131" value="96">
+<div id="sizeChart"></div><p id="match" role="status"></p><p class="caption">Illustrative sizes only. Real sizing depends on the item and brand.</p></div></dialog><div id="toast" role="status"></div><noscript><p>Please enable JavaScript to use the page controls. <a href="assets/Surya-Prabhath-Reddy-C.pdf">Download résumé</a>.</p></noscript>
+</body>
+</html>
